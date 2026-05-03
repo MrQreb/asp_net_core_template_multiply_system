@@ -1,0 +1,16 @@
+services:
+  postgres_db:
+    image: postgres:18.3
+    container_name: postgres_wepapi
+    restart: always
+    environment:
+      POSTGRES_DB: punto_venta
+      POSTGRES_USER: eduard
+      POSTGRES_PASSWORD: admin
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql
+
+volumes:
+  postgres_data:
