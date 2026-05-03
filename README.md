@@ -77,3 +77,4 @@ dotnet watch run
 ```code
 http://localhost:5063/docs
 ```
+# asp_net_core_template_multiply_system
